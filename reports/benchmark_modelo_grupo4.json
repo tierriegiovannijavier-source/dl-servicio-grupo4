@@ -1,0 +1,13 @@
+{
+  "modelo": "modelo_grupo4.keras",
+  "tamano_mb": 9.22,
+  "peticiones": 100,
+  "latencia_p50_ms": 9.48,
+  "latencia_p95_ms": 12.89,
+  "throughput_peticiones_s": 101.6,
+  "arranque_en_frio_ms": 3976.2,
+  "ram_proceso_mb": 824,
+  "ram_incremento_mb": 792,
+  "hardware": "Intel Xeon 2,1 GHz · 2 vCPU · 8 GB RAM · Linux (sin GPU)",
+  "nota": "Latencia del modelo (sin HTTP). La latencia de la API se mide en el Hito 2."
+}

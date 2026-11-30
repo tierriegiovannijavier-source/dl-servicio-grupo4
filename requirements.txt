@@ -1,0 +1,5 @@
+# Hito 1 · baseline y benchmark
+tensorflow-cpu==2.21.0
+numpy
+psutil
+# Hito 2 · servicio (se agregan: fastapi, uvicorn, python-multipart, pillow, pytest, httpx, ruff)

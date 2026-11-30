@@ -1,0 +1,38 @@
+{
+  "modelo": "MobileNetV2 (ImageNet, capas congeladas) + Dense softmax 2 clases",
+  "artefacto": "model/modelo_grupo4.keras",
+  "entrada": "150 x 150 x 1 (escala de grises), Rescaling incluido en el modelo",
+  "clases": {
+    "NORMAL": 0,
+    "PNEUMONIA": 1
+  },
+  "parametros_totales": 2260546,
+  "parametros_entrenables": 2562,
+  "particion": {
+    "entrenamiento": 4401,
+    "validacion": 805,
+    "prueba": 624,
+    "criterio": "por paciente, semilla 42"
+  },
+  "validacion": {
+    "accuracy": 0.9578
+  },
+  "prueba": {
+    "accuracy": 0.8317,
+    "f1_macro": 0.7999,
+    "recall_neumonia": 0.9846,
+    "recall_normal": 0.5769,
+    "matriz_confusion": {
+      "VN": 135,
+      "FP": 99,
+      "FN": 6,
+      "VP": 384
+    }
+  },
+  "entrenamiento": {
+    "epocas": 10,
+    "segundos_por_epoca_T4": 4.88,
+    "early_stopping": "val_loss, paciencia 4"
+  },
+  "fuente": "notebooks/01_baseline.ipynb (Google Colab, GPU T4, TensorFlow 2.21)"
+}
