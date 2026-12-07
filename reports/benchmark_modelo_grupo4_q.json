@@ -1,0 +1,11 @@
+{
+  "modelo": "modelo_grupo4_q.tflite",
+  "tamano_mb": 2.43,
+  "peticiones": 100,
+  "latencia_p50_ms": 4.24,
+  "latencia_p95_ms": 5.17,
+  "throughput_peticiones_s": 228.2,
+  "arranque_en_frio_ms": 9.6,
+  "ram_proceso_mb": 71,
+  "hardware": "Intel(R) Xeon(R) Processor @ 2.10GHz · 2 vCPU · 8 GB RAM · Linux"
+}

@@ -1,0 +1,15 @@
+{
+  "modelo": "modelo_grupo4.keras",
+  "carpeta": "datos/test (624 imágenes)",
+  "imagenes": 624,
+  "accuracy": 0.8317,
+  "f1_macro": 0.7999,
+  "recall_neumonia": 0.9846,
+  "recall_normal": 0.5769,
+  "matriz_confusion": {
+    "VN": 135,
+    "FP": 99,
+    "FN": 6,
+    "VP": 384
+  }
+}

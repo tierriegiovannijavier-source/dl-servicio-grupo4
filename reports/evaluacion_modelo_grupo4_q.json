@@ -1,0 +1,15 @@
+{
+  "modelo": "modelo_grupo4_q.tflite",
+  "carpeta": "datos/test (624 imágenes)",
+  "imagenes": 624,
+  "accuracy": 0.8478,
+  "f1_macro": 0.8236,
+  "recall_neumonia": 0.9744,
+  "recall_normal": 0.6368,
+  "matriz_confusion": {
+    "VN": 149,
+    "FP": 85,
+    "FN": 10,
+    "VP": 380
+  }
+}
