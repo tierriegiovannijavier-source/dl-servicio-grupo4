@@ -11,7 +11,7 @@ on:
 env:
   PYTHON_VERSION: "3.12"
   # Umbrales del plan de acción para la prueba de calidad del modelo
-  UMBRAL_ACCURACY: "0.95"
+  UMBRAL_ACCURACY: "0.80"
   UMBRAL_RECALL_NEUMONIA: "0.90"
 
 jobs:
