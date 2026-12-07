@@ -1,5 +1,7 @@
-# Hito 1 · baseline y benchmark
-tensorflow-cpu==2.21.0
-numpy
-psutil
-# Hito 2 · servicio (se agregan: fastapi, uvicorn, python-multipart, pillow, pytest, httpx, ruff)
+# Servicio de inferencia (lo que instala la imagen Docker)
+fastapi==0.165.2
+uvicorn==0.54.0
+python-multipart==0.0.32
+pillow==13.0.0
+numpy==2.5.3
+ai-edge-litert==2.4.1

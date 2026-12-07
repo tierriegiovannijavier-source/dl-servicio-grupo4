@@ -6,3 +6,4 @@ venv/
 *.zip
 datos/
 .ipynb_checkpoints/
+logs/

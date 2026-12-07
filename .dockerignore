@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+notebooks
+reports
+tests
+scripts
+logs
+model/*.keras
+*.zip
+.env
